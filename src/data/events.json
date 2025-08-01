@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Community Garden Cleanup",
+    "organizedBy": "Green Earth Initiative",
+    "description": "Join us for a meaningful day of environmental stewardship as we clean and beautify our local community garden. This event is perfect for volunteers of all ages who want to make a direct impact on their neighborhood's green spaces. We'll be removing weeds, planting new flowers, setting up composting areas, and creating a more welcoming space for everyone to enjoy. All tools and refreshments will be provided. Come dressed in comfortable clothes you don't mind getting dirty, and bring your enthusiasm for making our community more beautiful and sustainable.",
+    "date": "March 15, 2025",
+    "time": "9:00 AM - 2:00 PM",
+    "status": "Open",
+    "registerLink": "https://forms.google.com/community-garden-cleanup",
+    "backgroundImage": "https://images.pexels.com/photos/2886937/pexels-photo-2886937.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "id": 2,
+    "title": "Senior Center Tech Workshop",
+    "organizedBy": "Digital Inclusion Project",
+    "description": "Help bridge the digital divide by teaching senior citizens essential technology skills. In this rewarding volunteer opportunity, you'll work one-on-one with elderly community members to help them navigate smartphones, tablets, and basic computer functions. We'll cover topics like video calling family members, online banking safety, social media basics, and accessing telehealth services. No advanced technical knowledge required - just patience, kindness, and a willingness to help others connect with the digital world. This is an incredibly fulfilling way to make a lasting impact on someone's daily life and independence.",
+    "date": "March 22, 2025",
+    "time": "10:00 AM - 4:00 PM",
+    "status": "Open",
+    "registerLink": "https://forms.google.com/senior-tech-workshop",
+    "backgroundImage": "https://images.pexels.com/photos/8488642/pexels-photo-8488642.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "id": 3,
+    "title": "Food Bank Distribution",
+    "organizedBy": "Community Food Network",
+    "description": "Make a direct impact on food insecurity in our community by volunteering at our monthly food distribution event. Volunteers will help sort donations, pack family-sized food boxes, assist clients with selection, and ensure smooth operations throughout the day. This is physically active volunteer work that requires standing, lifting (up to 25 lbs), and working in a fast-paced environment. We serve over 200 families each month, and your contribution helps ensure everyone in our community has access to nutritious meals. It's incredibly rewarding to see the immediate positive impact of your efforts on local families.",
+    "date": "March 8, 2025",
+    "time": "8:00 AM - 12:00 PM",
+    "status": "Closed",
+    "registerLink": "https://forms.google.com/food-bank-distribution",
+    "backgroundImage": "https://images.pexels.com/photos/6995285/pexels-photo-6995285.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "id": 4,
+    "title": "Youth Mentorship Program",
+    "organizedBy": "Future Leaders Foundation",
+    "description": "Become a positive role model and mentor for at-risk youth in our community. This ongoing program pairs volunteers with teenagers who could benefit from additional guidance and support. As a mentor, you'll meet with your mentee weekly for activities like homework help, career exploration, life skills development, and recreational activities. We're looking for committed volunteers who can provide consistent support over a minimum 6-month period. Background checks are required, and we provide comprehensive training on effective mentoring techniques, communication skills, and recognizing signs of trauma. This is an opportunity to make a profound, long-lasting difference in a young person's life trajectory.",
+    "date": "April 5, 2025",
+    "time": "3:00 PM - 6:00 PM",
+    "status": "Open",
+    "registerLink": "https://forms.google.com/youth-mentorship",
+    "backgroundImage": "https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "id": 5,
+    "title": "Beach Cleanup Drive",
+    "organizedBy": "Ocean Conservation Society",
+    "description": "Join our environmental conservation efforts by participating in a comprehensive beach cleanup initiative. This event combines immediate environmental action with education about marine ecosystem protection. Volunteers will collect trash and debris along 2 miles of coastline, document pollution patterns for research purposes, and learn about the impact of plastic waste on marine life. We'll provide all cleanup supplies, data collection sheets, reusable water bottles, and a healthy lunch. The event concludes with a group reflection session where we discuss the day's findings and ongoing conservation strategies. Perfect for environmentally conscious individuals, families, and students needing community service hours.",
+    "date": "April 12, 2025",
+    "time": "7:00 AM - 1:00 PM",
+    "status": "Open",
+    "registerLink": "https://forms.google.com/beach-cleanup",
+    "backgroundImage": "https://images.pexels.com/photos/2547565/pexels-photo-2547565.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  {
+    "id": 6,
+    "title": "Library Reading Program",
+    "organizedBy": "Literacy First Initiative",
+    "description": "Support childhood literacy by volunteering with our weekly reading program for elementary school children. Volunteers will read aloud to small groups of children, help with basic reading comprehension activities, and assist with craft projects related to story themes. This program serves children from underserved communities who may not have access to books at home. No teaching experience required - just enthusiasm for reading and working with children. We provide all materials, story selections, and activity guides. Background checks are required for all volunteers working with minors. Sessions run for 8 weeks, and we ask for consistent weekly commitment to build relationships with the children.",
+    "date": "April 19, 2025",
+    "time": "2:00 PM - 5:00 PM",
+    "status": "Open",
+    "registerLink": "https://forms.google.com/library-reading",
+    "backgroundImage": "https://images.pexels.com/photos/8613268/pexels-photo-8613268.jpeg?auto=compress&cs=tinysrgb&w=800"
+  }
+]
